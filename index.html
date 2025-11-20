@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AçaiDicasa - Cardápio Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-img">🍇</div>
+                <div class="logo-text">AçaiDicasa</div>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Procurar no cardápio...">
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>APROVEITE MONTE SEU AÇAÍ!!!</h1>
+            <p>Escolha entre nossas deliciosas opções</p>
+            <div class="price-highlight">A partir de R$ 8,00</div>
+            <a href="#acai" class="cta-button">Monte Agora</a>
+        </div>
+    </section>
+
+    <!-- Category Tabs -->
+    <div class="container">
+        <div class="category-tabs">
+            <button class="tab-btn active" data-category="acai">Açaí 🍇</button>
+            <button class="tab-btn" data-category="sorvete">Sorvete & Picolé 🍦</button>
+            <button class="tab-btn" data-category="outros">Outros 🥤</button>
+        </div>
+    </div>
+
+    <!-- Menu Sections -->
+    <div class="container">
+        <!-- Açaí Section -->
+        <section id="acai" class="menu-section active">
+            <h2 class="section-title">Açaí 🍇</h2>
+            <div class="menu-items">
+                <!-- Açaí 150g -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🥣🫐
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Açaí 150g</h3>
+                        <p class="item-description">2 acompanhamentos e 1 calda</p>
+                        <div class="item-price">R$ 8,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="1" data-name="Açaí 150g" data-price="8.00" data-toppings-limit="2" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Açaí 200g -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🥣🫐
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Açaí 200g</h3>
+                        <p class="item-description">3 acompanhamentos e 1 calda</p>
+                        <div class="item-price">R$ 10,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="2" data-name="Açaí 200g" data-price="10.00" data-toppings-limit="3" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Açaí 300g -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🥣🫐
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Açaí 300g</h3>
+                        <p class="item-description">4 acompanhamentos e 1 calda</p>
+                        <div class="item-price">R$ 15,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="3" data-name="Açaí 300g" data-price="15.00" data-toppings-limit="4" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Açaí 400g -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🥣🫐
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Açaí 400g</h3>
+                        <p class="item-description">5 acompanhamentos e 1 calda</p>
+                        <div class="item-price">R$ 20,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="4" data-name="Açaí 400g" data-price="20.00" data-toppings-limit="5" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Açaí 500g -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🥣🫐
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Açaí 500g</h3>
+                        <p class="item-description">6 acompanhamentos e 1 calda</p>
+                        <div class="item-price">R$ 24,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="5" data-name="Açaí 500g" data-price="24.00" data-toppings-limit="6" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Barca de Açaí -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🛶
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Barca de Açaí</h3>
+                        <p class="item-description">8 acompanhamentos e 2 caldas</p>
+                        <div class="item-price">R$ 35,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="6" data-name="Barca de Açaí" data-price="35.00" data-toppings-limit="8" data-syrups-limit="2">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sorvete Section -->
+        <section id="sorvete" class="menu-section">
+            <h2 class="section-title">Sorvete & Picolé 🍦</h2>
+            <div class="menu-items">
+                <!-- Sorvete de Casquinha -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🍦
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Sorvete de Casquinha</h3>
+                        <p class="item-description">Delicioso sorvete na casquinha com 1 calda</p>
+                        <div class="item-price">R$ 6,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="7" data-name="Sorvete de Casquinha" data-price="6.00" data-toppings-limit="0" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Porção R$5 -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🍨
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Porção de Sorvete</h3>
+                        <p class="item-description">Porção pequena com 1 calda</p>
+                        <div class="item-price">R$ 5,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="8" data-name="Porção de Sorvete R$5" data-price="5.00" data-toppings-limit="0" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Porção R$10 -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🍨
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Porção de Sorvete</h3>
+                        <p class="item-description">Porção média com 1 calda</p>
+                        <div class="item-price">R$ 10,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="9" data-name="Porção de Sorvete R$10" data-price="10.00" data-toppings-limit="0" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Porção R$15 -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🍨
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Porção de Sorvete</h3>
+                        <p class="item-description">Porção grande com 1 calda</p>
+                        <div class="item-price">R$ 15,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="10" data-name="Porção de Sorvete R$15" data-price="15.00" data-toppings-limit="0" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Porção R$20 -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🍨
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Porção de Sorvete</h3>
+                        <p class="item-description">Porção família com 1 calda</p>
+                        <div class="item-price">R$ 20,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="11" data-name="Porção de Sorvete R$20" data-price="20.00" data-toppings-limit="0" data-syrups-limit="1">Personalizar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Picolé -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        🍭
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Picolé</h3>
+                        <p class="item-description">Picolé de diversos sabores</p>
+                        <div class="item-price">R$ 2,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="12" data-name="Picolé" data-price="2.00" data-toppings-limit="0" data-syrups-limit="0">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Outros Section -->
+        <section id="outros" class="menu-section">
+            <h2 class="section-title">Outros 🥤</h2>
+            <div class="menu-items">
+                <!-- Água -->
+                <div class="menu-item">
+                    <div class="item-image">
+                        💧
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Água</h3>
+                        <p class="item-description">Água mineral 500ml</p>
+                        <div class="item-price">R$ 2,00</div>
+                        <div class="item-actions">
+                            <button class="customize-btn" data-id="13" data-name="Água" data-price="2.00" data-toppings-limit="0" data-syrups-limit="0">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Cart Icon -->
+    <div class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count">0</span>
+    </div>
+
+    <!-- Cart -->
+    <div class="cart-container">
+        <div class="cart-header">
+            <h3>Meu Carrinho</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span>R$ <span class="total-amount">0,00</span></span>
+        </div>
+        <div class="cart-actions">
+            <button class="checkout-button">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <!-- Customization Modal -->
+    <div class="customization-modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h2 class="modal-title">Personalize seu Pedido</h2>
+            
+            <!-- Cremos Section -->
+            <div class="toppings-section" id="cremos-section">
+                <div class="section-header">
+                    <h3 class="section-title-small">Cremos</h3>
+                    <div class="counter">
+                        <span class="counter-value" id="cremos-count">0/0</span>
+                    </div>
+                </div>
+                <div class="toppings-grid" id="cremos-grid">
+                    <!-- Cremos will be added here dynamically -->
+                </div>
+            </div>
+            
+            <div class="toppings-section" id="toppings-section">
+                <div class="section-header">
+                    <h3 class="section-title-small">Acompanhamentos</h3>
+                    <div class="counter">
+                        <span class="counter-value" id="toppings-count">0/0</span>
+                    </div>
+                </div>
+                <div class="toppings-grid" id="toppings-grid">
+                    <!-- Toppings will be added here dynamically -->
+                </div>
+            </div>
+            
+            <div class="toppings-section" id="syrups-section">
+                <div class="section-header">
+                    <h3 class="section-title-small">Caldas</h3>
+                    <div class="counter">
+                        <span class="counter-value" id="syrups-count">0/0</span>
+                    </div>
+                </div>
+                <div class="toppings-grid" id="syrups-grid">
+                    <!-- Syrups will be added here dynamically -->
+                </div>
+            </div>
+            
+            <div class="modal-actions">
+                <button class="add-to-cart-modal" id="add-customized">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Horários de Funcionamento</h3>
+                    <div class="opening-hours">
+                        <p><strong>Segunda a Sabado:</strong> 09:00 - 21:00</p>
+                        <p><strong>Domingos e Feriados:</strong> 10:00 - 21:00</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Redes Sociais</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Informações</h3>
+                    <p>Termos de pagamento</p>
+                    <p>Licença de entrega</p>
+                    <p>Política de privacidade</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AçaiDicasa. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
